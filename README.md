@@ -1,3 +1,5 @@
+> **Tetris with C++ and the Win32 API**, structured like a small Unity-style game framework.
+
 
 > C++ WinAPI를 이용하여 제작한 테트리스 게임입니다. <br>
 > 대학교 2학년 2학기에 스스로 공부를 하면서 제작 하였습니다. <br>
